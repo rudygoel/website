@@ -16,6 +16,10 @@
     {
       "source": "/typefully",
       "destination": "https://rudy-dashboard.vercel.app/dashboard/typefully"
+    },
+    {
+      "source": "/content",
+      "destination": "https://rudy-dashboard.vercel.app/dashboard/content"
     }
   ]
 }
