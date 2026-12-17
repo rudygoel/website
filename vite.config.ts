@@ -3,7 +3,6 @@ import { promises as fs } from "node:fs";
 import path from "node:path";
 import sirv from "sirv";
 import react from "@vitejs/plugin-react";
-import { portfolioPages } from "./scripts/portfolio-pages";
 
 /**
  * Serves the root-level /assets directory at /assets/* in dev,
@@ -105,10 +104,6 @@ export default defineConfig({
     rootAssets(),
     apiRoutes(),
     react(),
-    portfolioPages([
-      { slug: "anti-resume", pdf: "public/portfolio/rudy-goel-anti-resume.pdf", title: "Rudy Goel, anti-resume", blend: "#FAF7F1" },
-      { slug: "results", pdf: "public/portfolio/rudy-goel-results.pdf", title: "Rudy Goel, creative strategy results" },
-    ]),
   ],
   resolve: {
     alias: {
