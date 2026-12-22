@@ -206,7 +206,11 @@ a:focus-visible {
   .bar { height: 60px; gap: 8px; padding: 0 12px; }
   .bar-label { display: none; }
   .bar-back, .bar-dl { min-width: 44px; justify-content: center; }
-  .tabs a { padding: 0 14px; font-size: 14px; }
+  /* Home has its own tab, so the back arrow makes way for three tabs */
+  .bar { grid-template-columns: auto auto; justify-content: space-between; }
+  .bar-back { display: none; }
+  .tabs a { padding: 0 12px; }
+  .tabs a { font-size: 14px; }
   .doc { padding: 16px 10px 8px; }
   .pdf-page { margin-bottom: 12px; border-radius: 4px; }
   .doc-next { padding: 16px 10px 0; }
