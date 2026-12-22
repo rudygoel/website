@@ -69,8 +69,8 @@
 .ads:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 .ads button.shot { cursor: pointer; }
 .ads button.shot:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
-.row-head { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 15px; }
-.row-head span { flex: 1; color: #555; }
+.row-head { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 0 0 10px; font-size: 15px; }
+.row-head span { color: #555; }
 .row-head button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #111; border-radius: 50%; background: var(--paper-raised); color: #111; cursor: pointer; }
 .row-head button:hover { background: #111; color: #fff; }
 .row-head button:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
@@ -91,6 +91,15 @@
 .plain { margin: 0 0 22px; padding: 0; list-style: none; }
 .plain li { position: relative; padding-left: 24px; margin-bottom: 12px; }
 .plain li::before { content: ""; position: absolute; left: 4px; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+
+/* Results is centred top to bottom. Lists drop their dots so the lines sit in the middle */
+.centred { text-align: center; }
+.centred p, .centred h3 { text-wrap: balance; }
+.centred .tags, .centred .jump { justify-content: center; }
+.centred .ads { justify-content: safe center; }
+.centred .stats div { text-align: center; }
+.centred .plain li { padding-left: 0; max-width: 640px; margin-left: auto; margin-right: auto; text-wrap: balance; }
+.centred .plain li::before { display: none; }
 
 /* CV */
 .cv { margin-top: 36px; font-size: 16px; font-weight: 400; line-height: 1.5; }
@@ -147,6 +156,7 @@
 
 @media print {
   .bar, .doc-next, .contact, .play, .row-head, .jump, .web-only { display: none !important; }
+  .cta .btn-ig { background: #D62976 !important; border-color: #D62976 !important; }
   .ads { --h: 320px; flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; }
   body { background: #fff !important; }
   .sheet { padding-top: 10px; }

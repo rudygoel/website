@@ -703,6 +703,9 @@
     .cta-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
     .cta .btn { gap: 10px; background: var(--ink); color: var(--paper-raised); border-color: var(--ink); }
     .cta .btn:hover { background: var(--tobacco-deep); border-color: var(--tobacco-deep); }
+    .cta .btn-wa, .cta .btn-wa:hover { background: #128C4B; border-color: #128C4B; color: #fff; }
+    .cta .btn-ig, .cta .btn-ig:hover { background: linear-gradient(45deg, #E0561F, #D62976 40%, #962FBF 75%, #4F5BD5) border-box; border-color: transparent; color: #fff; }
+    .cta .btn-wa:hover, .cta .btn-ig:hover { filter: brightness(1.1); }
     .cta .btn svg { width: 20px; height: 20px; flex: none; }
     .cta .btn-line { background: transparent; color: var(--ink); }
     .cta .btn-line:hover { background: var(--ink); color: var(--paper-raised); border-color: var(--ink); }
@@ -734,7 +737,7 @@
     <div class="strip-label">
       <h3>Statics</h3>
       <p>Tap any ad to enlarge, or download the full set.</p>
-      <a class="zip-link" href="/portfolio/rudy-goel-static-ads.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download all 37 statics <span>ZIP, 8.4 MB</span></a>
+      <a class="zip-link" href="/portfolio/rudy-goel-static-ads.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download all 41 statics <span>ZIP, 9.6 MB</span></a>
     </div>
     <div class="strip-wrap strip-wrap--statics">
     <button class="strip-arrow strip-arrow--prev" type="button" data-strip-step="-1" aria-label="Scroll statics left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
@@ -742,9 +745,9 @@
     <div class="strip" data-strip data-speed="-74.4">
       <ul class="strip-track">
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/scout24-inbox-lg.webp" data-caption="The inbox. Scout24, 41 creator sign-ups at A$4.10 each, 10.6% CTR" aria-label="Enlarge: The inbox, Scout24"><img src="/portfolio/work/statics/scout24-inbox-sm.webp" alt="Phone notifications static ad for Scout24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/scout24-inbox-lg.webp" data-caption="The inbox. Scout24, 50 creator sign-ups at A$4.47 each, 11.8% CTR" aria-label="Enlarge: The inbox, Scout24"><img src="/portfolio/work/statics/scout24-inbox-sm.webp" alt="Phone notifications static ad for Scout24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
             <p class="card-title">The inbox</p>
-            <p class="card-meta">Scout24 · 41 sign-ups at A$4.10</p>
+            <p class="card-meta">Scout24 · 50 sign-ups at A$4.47 · 11.8% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-dance-costumes-lg.webp" data-caption="The dance costumes. Ice Fabrics, native ad, 6.0x ROAS (11 purchases on US$199), 20.2% CTR, 3.2% link CTR" aria-label="Enlarge: The dance costumes, Ice Fabrics, story ad"><img src="/portfolio/work/statics/icefabrics-dance-costumes-sm.webp" alt="Story ad for Ice Fabrics: a woman sewing red satin costumes" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -752,14 +755,19 @@
             <p class="card-meta">Ice Fabrics · 6.0x ROAS · 20.2% CTR</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/breaking-news-lg.webp" data-caption="Breaking news. DJ Accelerator, 55 leads, best static in the account" aria-label="Enlarge: Breaking news, DJ Accelerator"><img src="/portfolio/work/statics/breaking-news-sm.webp" alt="Breaking news static ad for DJ Accelerator" width="1200" height="1200" loading="lazy" decoding="async" /></button>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/breaking-news-lg.webp" data-caption="Breaking news. DJ Accelerator, 59 leads at £6.20, 7.3% CTR, best static in the account" aria-label="Enlarge: Breaking news, DJ Accelerator"><img src="/portfolio/work/statics/breaking-news-sm.webp" alt="Breaking news static ad for DJ Accelerator" width="1200" height="1200" loading="lazy" decoding="async" /></button>
             <p class="card-title">Breaking news</p>
-            <p class="card-meta">DJ Accelerator · <b>55 leads, best static in the account</b></p>
+            <p class="card-meta">DJ Accelerator · 59 leads at £6.20 · 7.3% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/otto-paralegals-lg.webp" data-caption="Made for paralegals. Otto" aria-label="Enlarge: Made for paralegals, Otto"><img src="/portfolio/work/statics/otto-paralegals-sm.webp" alt="Made for paralegals, static ad for Otto" width="1080" height="1350" loading="lazy" decoding="async" /></button>
             <p class="card-title">Made for paralegals</p>
             <p class="card-meta">Otto · Hero static</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-bf-offer-grid-lg.webp" data-caption="Black Friday offer grid. Ice Fabrics, 7.8x ROAS (11 purchases on US$153), 2.8% CTR" aria-label="Enlarge: Black Friday offer grid, Ice Fabrics"><img src="/portfolio/work/statics/icefabrics-bf-offer-grid-sm.webp" alt="Black Friday offer grid, static ad for Ice Fabrics" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Black Friday offer grid</p>
+            <p class="card-meta">Ice Fabrics · 7.8x ROAS · 2.8% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-news-page-rush-lg.webp" data-caption="News page: creators rush. Creator24" aria-label="Enlarge: News page: creators rush, Creator24"><img src="/portfolio/work/statics/creator24-news-page-rush-sm.webp" alt="News page: creators rush static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -802,9 +810,9 @@
             <p class="card-meta">Ice Fabrics · 3.3x ROAS · 2.8% CTR</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/before-after-lg.webp" data-caption="Before / after. DJ Accelerator, 17% CTR" aria-label="Enlarge: Before / after, DJ Accelerator"><img src="/portfolio/work/statics/before-after-sm.webp" alt="Before / after static ad for DJ Accelerator" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/before-after-lg.webp" data-caption="Before / after. DJ Accelerator, 3 leads at £14.60, 10.5% CTR" aria-label="Enlarge: Before / after, DJ Accelerator"><img src="/portfolio/work/statics/before-after-sm.webp" alt="Before / after static ad for DJ Accelerator" width="1080" height="1350" loading="lazy" decoding="async" /></button>
             <p class="card-title">Before / after</p>
-            <p class="card-meta">DJ Accelerator · <b>17% CTR</b></p>
+            <p class="card-meta">DJ Accelerator · 3 leads at £14.60 · 10.5% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/otto-texting-lg.webp" data-caption="Texting an AI box. Otto" aria-label="Enlarge: Texting an AI box, Otto"><img src="/portfolio/work/statics/otto-texting-sm.webp" alt="Texting an AI box, static ad for Otto" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -847,6 +855,11 @@
             <p class="card-meta">Creator24</p>
           </li>
           <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-sequin-velvet-lg.webp" data-caption="New arrival: sequin velvet. Ice Fabrics, 5.0x ROAS (3 purchases on US$120), 3.1% CTR" aria-label="Enlarge: New arrival: sequin velvet, Ice Fabrics"><img src="/portfolio/work/statics/icefabrics-sequin-velvet-sm.webp" alt="New arrival: sequin velvet, static ad for Ice Fabrics" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">New arrival: sequin velvet</p>
+            <p class="card-meta">Ice Fabrics · 5.0x ROAS · 3.1% CTR</p>
+          </li>
+          <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-pick-your-character-lg.webp" data-caption="Pick your character. Welham sunglasses, spec" aria-label="Enlarge: Pick your character, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-pick-your-character-sm.webp" alt="Pick your character static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
             <p class="card-title">Pick your character</p>
             <p class="card-meta">Welham sunglasses, spec</p>
@@ -857,9 +870,9 @@
             <p class="card-meta">Creator24</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/ugly-doodle-lg.webp" data-caption="Ugly doodle. DJ Accelerator, 12 leads" aria-label="Enlarge: Ugly doodle, DJ Accelerator"><img src="/portfolio/work/statics/ugly-doodle-sm.webp" alt="Ugly doodle static ad for DJ Accelerator" width="928" height="1152" loading="lazy" decoding="async" /></button>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/ugly-doodle-lg.webp" data-caption="Ugly doodle. DJ Accelerator, 20 leads at £11.59, 8.4% CTR" aria-label="Enlarge: Ugly doodle, DJ Accelerator"><img src="/portfolio/work/statics/ugly-doodle-sm.webp" alt="Ugly doodle static ad for DJ Accelerator" width="928" height="1152" loading="lazy" decoding="async" /></button>
             <p class="card-title">Ugly doodle</p>
-            <p class="card-meta">DJ Accelerator · <b>12 leads</b></p>
+            <p class="card-meta">DJ Accelerator · 20 leads at £11.59 · 8.4% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/otto-traders-lg.webp" data-caption="Made for traders. Otto" aria-label="Enlarge: Made for traders, Otto"><img src="/portfolio/work/statics/otto-traders-sm.webp" alt="Made for traders, static ad for Otto" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -892,6 +905,16 @@
             <p class="card-meta">Otto · Offer static</p>
           </li>
           <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-news-page-lg.webp" data-caption="News page: Joann closed. Ice Fabrics, 3.1x ROAS (5 purchases on US$103), 15.2% CTR" aria-label="Enlarge: News page: Joann closed, Ice Fabrics"><img src="/portfolio/work/statics/icefabrics-news-page-sm.webp" alt="News page: Joann closed, static ad for Ice Fabrics" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">News page: Joann closed</p>
+            <p class="card-meta">Ice Fabrics · 3.1x ROAS · 15.2% CTR</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/scout24-payments-feed-lg.webp" data-caption="The payments feed. Scout24, 7 creator sign-ups at A$15.47 each, 9.4% CTR" aria-label="Enlarge: The payments feed, Scout24"><img src="/portfolio/work/statics/scout24-payments-feed-sm.webp" alt="The payments feed, static ad for Scout24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">The payments feed</p>
+            <p class="card-meta">Scout24 · 7 sign-ups at A$15.47 · 9.4% CTR</p>
+          </li>
+          <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-mirror-lg.webp" data-caption="For the man you’re becoming. Welham sunglasses, spec" aria-label="Enlarge: For the man you’re becoming, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-mirror-sm.webp" alt="For the man you’re becoming static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
             <p class="card-title">For the man you’re becoming</p>
             <p class="card-meta">Welham sunglasses, spec</p>
@@ -907,9 +930,9 @@
             <p class="card-meta">Ice Fabrics · 2.7x ROAS · 4.9% CTR</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/headaches-meme-lg.webp" data-caption="Types of headaches meme. DJ Accelerator, 5.5% CTR" aria-label="Enlarge: Types of headaches meme, DJ Accelerator"><img src="/portfolio/work/statics/headaches-meme-sm.webp" alt="Types of headaches meme static ad for DJ Accelerator" width="1200" height="1490" loading="lazy" decoding="async" /></button>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/headaches-meme-lg.webp" data-caption="Types of headaches meme. DJ Accelerator, 2 leads at £6.89, 5.5% CTR" aria-label="Enlarge: Types of headaches meme, DJ Accelerator"><img src="/portfolio/work/statics/headaches-meme-sm.webp" alt="Types of headaches meme static ad for DJ Accelerator" width="1200" height="1490" loading="lazy" decoding="async" /></button>
             <p class="card-title">Types of headaches meme</p>
-            <p class="card-meta">DJ Accelerator · <b>5.5% CTR</b></p>
+            <p class="card-meta">DJ Accelerator · 2 leads at £6.89 · 5.5% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/otto-personal-ai-lg.webp" data-caption="The personal AI computer. Otto" aria-label="Enlarge: The personal AI computer, Otto"><img src="/portfolio/work/statics/otto-personal-ai-sm.webp" alt="The personal AI computer, static ad for Otto" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -961,7 +984,7 @@
               <button class="reel-play" type="button" aria-label="Play: The back of the quilt"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></span></button>
             </div>
             <p class="card-title">The back of the quilt</p>
-            <p class="card-meta">Ice Fabrics · AI story video</p>
+            <p class="card-meta">Ice Fabrics · AI story video · 6.6% CTR</p>
           </li>
           <li class="reel">
             <div class="reel-media">
@@ -1001,7 +1024,7 @@
               <button class="reel-play" type="button" aria-label="Play: You’re way too old to make this DJing thing happen"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></span></button><span class="reel-badge">The winner</span>
             </div>
             <p class="card-title">“You’re way too old to make this DJing thing happen”</p>
-            <p class="card-meta">DJ Accelerator · Talking head reel · <b>7.99% CTR</b></p>
+            <p class="card-meta">DJ Accelerator · Talking head reel · £2,048 spent, 7.99% CTR</p>
           </li>
           <li class="reel">
             <div class="reel-media">
@@ -1009,7 +1032,7 @@
               <button class="reel-play" type="button" aria-label="Play: The dad who left"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></span></button><span class="reel-badge">Made sales</span>
             </div>
             <p class="card-title">The dad who left</p>
-            <p class="card-meta">Rovella · AI singing story · <b>3 sales, 7.2% CTR</b></p>
+            <p class="card-meta">Rovella · AI singing story · 3 sales at US$54, 7.2% CTR</p>
           </li>
           <li class="reel">
             <div class="reel-media">
@@ -1017,7 +1040,7 @@
               <button class="reel-play" type="button" aria-label="Play: Slow-growing vs fast-growing DJs"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></span></button><span class="reel-badge">Cheapest qualified lead</span>
             </div>
             <p class="card-title">Slow-growing vs fast-growing DJs</p>
-            <p class="card-meta">DJ Accelerator · Talking head with on-screen lists · <b>5.46% CTR</b></p>
+            <p class="card-meta">DJ Accelerator · Talking head with on-screen lists · 19 leads at £10.17, 5.5% CTR</p>
           </li>
           <li class="reel">
             <div class="reel-media">
@@ -1033,7 +1056,7 @@
               <button class="reel-play" type="button" aria-label="Play: How these DJs built careers without quitting their jobs"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></span></button>
             </div>
             <p class="card-title">How these DJs built careers without quitting their jobs</p>
-            <p class="card-meta">DJ Accelerator · B-roll montage · <b>6.08% CTR</b></p>
+            <p class="card-meta">DJ Accelerator · B-roll montage · 17 leads at £7.45, 6.08% CTR</p>
           </li>
           <li class="reel">
             <div class="reel-media">
@@ -1057,7 +1080,7 @@
               <button class="reel-play" type="button" aria-label="Play: Are you a firefighter trying to build a DJ career?"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></span></button>
             </div>
             <p class="card-title">“Are you a firefighter trying to build a DJ career?”</p>
-            <p class="card-meta">DJ Accelerator · Occupation callout · <b>4.17% CTR</b></p>
+            <p class="card-meta">DJ Accelerator · Occupation callout · 18 leads at £3.56, 4.2% CTR</p>
           </li>
           <li class="reel">
             <div class="reel-media">
@@ -1089,7 +1112,7 @@
               <button class="reel-play" type="button" aria-label="Play: The DJ who bins his decks"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></span></button><span class="reel-badge">AI UGC</span>
             </div>
             <p class="card-title">The DJ who bins his decks</p>
-            <p class="card-meta">DJ Accelerator · 8-second pattern-break hook</p>
+            <p class="card-meta">DJ Accelerator · 8-second pattern-break hook · 12.4% CTR</p>
           </li>
           <li class="reel">
             <div class="reel-media">
@@ -1142,8 +1165,8 @@
     <h2 id="cta-title">Want ads like these for your brand?</h2>
     <p>Send me a message with a link to your site and we'll get started.</p>
     <div class="cta-btns">
-      <a class="btn" href="https://wa.me/61400963446?text=Hey%20Rudy%2C%20I%20just%20went%20through%20your%20portfolio.%20I%27d%20like%20to%20talk%20about%20working%20together." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.5-2.2-1.2-1 .9a5 5 0 0 1-2.2-2.2l.9-1L10 7.8z"/></svg>WhatsApp me</a>
-      <a class="btn btn-line" href="https://ig.me/m/rudygoel_" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg>DM me on Instagram</a>
+      <a class="btn btn-wa" href="https://wa.me/61400963446?text=Hey%20Rudy%2C%20I%20just%20went%20through%20your%20portfolio.%20I%27d%20like%20to%20talk%20about%20working%20together." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.5-2.2-1.2-1 .9a5 5 0 0 1-2.2-2.2l.9-1L10 7.8z"/></svg>WhatsApp me</a>
+      <a class="btn btn-ig" href="https://ig.me/m/rudygoel_" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg>DM me on Instagram</a>
     </div>
   </section>
 
