@@ -696,6 +696,21 @@
       .btn, .ig-btn, .ig-tile img, .reel-play span, .static-open img, .strip-arrow { transition: none; }
       .ig-live::before { animation: none; }
     }
+  
+    .cta { max-width: 620px; margin: 40px auto 0; padding: 32px 24px; border: 1px solid var(--border-strong); border-radius: 16px; background: var(--paper-raised); text-align: center; }
+    .cta h2 { font-family: var(--font-display); font-weight: 400; font-size: 32px; line-height: 1.2; margin: 0 0 10px; text-wrap: balance; }
+    .cta p { margin: 0 0 22px; color: var(--ink-soft); font-size: 17px; line-height: 1.5; }
+    .cta-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .cta .btn { gap: 10px; background: var(--ink); color: var(--paper-raised); border-color: var(--ink); }
+    .cta .btn:hover { background: var(--tobacco-deep); border-color: var(--tobacco-deep); }
+    .cta .btn svg { width: 20px; height: 20px; flex: none; }
+    .cta .btn-line { background: transparent; color: var(--ink); }
+    .cta .btn-line:hover { background: var(--ink); color: var(--paper-raised); border-color: var(--ink); }
+    @media (max-width: 599px) {
+      .cta { margin: 32px 16px 0; padding: 26px 18px; }
+      .cta h2 { font-size: 27px; }
+      .cta .btn { width: 100%; }
+    }
   </style>
 </head>
 <body>
@@ -718,8 +733,8 @@
 
     <div class="strip-label">
       <h3>Statics</h3>
-      <p>Proven winners first. Tap any ad to enlarge, or download the full set.</p>
-      <a class="zip-link" href="/portfolio/rudy-goel-static-ads.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download all 28 statics <span>ZIP, 7.7 MB</span></a>
+      <p>Tap any ad to enlarge, or download the full set.</p>
+      <a class="zip-link" href="/portfolio/rudy-goel-static-ads.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download all 30 statics <span>ZIP, 7.4 MB</span></a>
     </div>
     <div class="strip-wrap strip-wrap--statics">
     <button class="strip-arrow strip-arrow--prev" type="button" data-strip-step="-1" aria-label="Scroll statics left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
@@ -732,9 +747,9 @@
             <p class="card-meta">Scout24 · 41 sign-ups at A$4.10</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-dance-costumes-lg.webp" data-caption="The dance costumes. Ice Fabrics, story ad, 8.1x ROAS (7 purchases on US$120)" aria-label="Enlarge: The dance costumes, Ice Fabrics, story ad"><img src="/portfolio/work/statics/icefabrics-dance-costumes-sm.webp" alt="Story ad for Ice Fabrics: a woman sewing red satin costumes" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-dance-costumes-lg.webp" data-caption="The dance costumes. Ice Fabrics, native ad, 6.0x ROAS (11 purchases on US$199), 20.2% CTR, 3.2% link CTR" aria-label="Enlarge: The dance costumes, Ice Fabrics, story ad"><img src="/portfolio/work/statics/icefabrics-dance-costumes-sm.webp" alt="Story ad for Ice Fabrics: a woman sewing red satin costumes" width="1080" height="1350" loading="lazy" decoding="async" /></button>
             <p class="card-title">The dance costumes</p>
-            <p class="card-meta">Ice Fabrics · 8.1x ROAS</p>
+            <p class="card-meta">Ice Fabrics · 6.0x ROAS · 20.2% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/breaking-news-lg.webp" data-caption="Breaking news. DJ Accelerator, 55 leads, best static in the account" aria-label="Enlarge: Breaking news, DJ Accelerator"><img src="/portfolio/work/statics/breaking-news-sm.webp" alt="Breaking news static ad for DJ Accelerator" width="1200" height="1200" loading="lazy" decoding="async" /></button>
@@ -742,9 +757,9 @@
             <p class="card-meta">DJ Accelerator · <b>55 leads, best static in the account</b></p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-casino-satin-lg.webp" data-caption="Christmas sale grid. Ice Fabrics, 4.4x ROAS (8 purchases on US$166)" aria-label="Enlarge: Christmas sale grid, Ice Fabrics"><img src="/portfolio/work/statics/icefabrics-casino-satin-sm.webp" alt="Christmas sale static for Ice Fabrics stretch satin" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">Christmas sale grid</p>
-            <p class="card-meta">Ice Fabrics · 4.4x ROAS</p>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-news-page-rush-lg.webp" data-caption="News page: creators rush. Creator24" aria-label="Enlarge: News page: creators rush, Creator24"><img src="/portfolio/work/statics/creator24-news-page-rush-sm.webp" alt="News page: creators rush static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">News page: creators rush</p>
+            <p class="card-meta">Creator24</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/squibb-ugly-doodle-lg.webp" data-caption="Ugly doodle. Simon Squibb, live test, 3-ad set: 127 sign-ups at £1.54" aria-label="Enlarge: Ugly doodle, Simon Squibb, live test"><img src="/portfolio/work/statics/squibb-ugly-doodle-sm.webp" alt="Ugly doodle static ad for Simon Squibb" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -752,34 +767,9 @@
             <p class="card-meta">Simon Squibb, live test · <b>3-ad set: 127 sign-ups at £1.54</b></p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-split-lg.webp" data-caption="The £50 difference. Welham sunglasses, spec" aria-label="Enlarge: The £50 difference, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-split-sm.webp" alt="The £50 difference static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
-            <p class="card-title">The £50 difference</p>
-            <p class="card-meta">Welham sunglasses, spec</p>
-          </li>
-          <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-purple-fur-lg.webp" data-caption="The purple fur stool. Ice Fabrics, story ad, 5.0x ROAS (4 purchases on US$88)" aria-label="Enlarge: The purple fur stool, Ice Fabrics, story ad"><img src="/portfolio/work/statics/icefabrics-purple-fur-sm.webp" alt="Story ad for Ice Fabrics: a cat on a purple faux fur stool" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">The purple fur stool</p>
-            <p class="card-meta">Ice Fabrics · 5.0x ROAS</p>
-          </li>
-          <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-news-page-rush-lg.webp" data-caption="News page: creators rush. Creator24" aria-label="Enlarge: News page: creators rush, Creator24"><img src="/portfolio/work/statics/creator24-news-page-rush-sm.webp" alt="News page: creators rush static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">News page: creators rush</p>
-            <p class="card-meta">Creator24</p>
-          </li>
-          <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/ugly-doodle-lg.webp" data-caption="Ugly doodle. DJ Accelerator, 12 leads" aria-label="Enlarge: Ugly doodle, DJ Accelerator"><img src="/portfolio/work/statics/ugly-doodle-sm.webp" alt="Ugly doodle static ad for DJ Accelerator" width="928" height="1152" loading="lazy" decoding="async" /></button>
-            <p class="card-title">Ugly doodle</p>
-            <p class="card-meta">DJ Accelerator · <b>12 leads</b></p>
-          </li>
-          <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-minky-fur-lg.webp" data-caption="Christmas sale: minky + fur. Ice Fabrics, about 3.2x ROAS (10 purchases on US$206)" aria-label="Enlarge: Christmas sale: minky + fur, Ice Fabrics"><img src="/portfolio/work/statics/icefabrics-minky-fur-sm.webp" alt="Christmas sale static for Ice Fabrics minky and faux fur" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">Christmas sale: minky + fur</p>
-            <p class="card-meta">Ice Fabrics · about 3.2x ROAS</p>
-          </li>
-          <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/squibb-lunch-break-lg.webp" data-caption="Day 458 on my lunch break. Simon Squibb, live test, 3-ad set: 127 sign-ups at £1.54" aria-label="Enlarge: Day 458 on my lunch break, Simon Squibb, live test"><img src="/portfolio/work/statics/squibb-lunch-break-sm.webp" alt="Day 458 on my lunch break static ad for Simon Squibb" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">Day 458 on my lunch break</p>
-            <p class="card-meta">Simon Squibb, live test · <b>3-ad set: 127 sign-ups at £1.54</b></p>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-fur-car-texts-lg.webp" data-caption="Purple fur in his car. Ice Fabrics, native ad, 6.7x ROAS (2 purchases on US$37), 6.9% CTR, 2.6% link CTR" aria-label="Enlarge: Purple fur in his car, Ice Fabrics, native ad"><img src="/portfolio/work/statics/icefabrics-fur-car-texts-sm.webp" alt="Native ad for Ice Fabrics: a text thread about purple faux fur in a car" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Purple fur in his car</p>
+            <p class="card-meta">Ice Fabrics · 6.7x ROAS · 6.9% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-ghosted-to-paid-lg.webp" data-caption="From ghosted to getting paid. Creator24" aria-label="Enlarge: From ghosted to getting paid, Creator24"><img src="/portfolio/work/statics/creator24-ghosted-to-paid-sm.webp" alt="From ghosted to getting paid static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -787,9 +777,19 @@
             <p class="card-meta">Creator24</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-pick-your-character-lg.webp" data-caption="Pick your character. Welham sunglasses, spec" aria-label="Enlarge: Pick your character, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-pick-your-character-sm.webp" alt="Pick your character static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
-            <p class="card-title">Pick your character</p>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-split-lg.webp" data-caption="The £50 difference. Welham sunglasses, spec" aria-label="Enlarge: The £50 difference, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-split-sm.webp" alt="The £50 difference static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
+            <p class="card-title">The £50 difference</p>
             <p class="card-meta">Welham sunglasses, spec</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-secret-lg.webp" data-caption="The secret. Creator24" aria-label="Enlarge: The secret, Creator24"><img src="/portfolio/work/statics/creator24-secret-sm.webp" alt="The secret static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">The secret</p>
+            <p class="card-meta">Creator24</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-casino-satin-lg.webp" data-caption="Christmas sale grid. Ice Fabrics, 3.3x ROAS (15 purchases on US$391), 2.8% CTR, 1.1% link CTR" aria-label="Enlarge: Christmas sale grid, Ice Fabrics"><img src="/portfolio/work/statics/icefabrics-casino-satin-sm.webp" alt="Christmas sale static for Ice Fabrics stretch satin" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Christmas sale grid</p>
+            <p class="card-meta">Ice Fabrics · 3.3x ROAS · 2.8% CTR</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/before-after-lg.webp" data-caption="Before / after. DJ Accelerator, 17% CTR" aria-label="Enlarge: Before / after, DJ Accelerator"><img src="/portfolio/work/statics/before-after-sm.webp" alt="Before / after static ad for DJ Accelerator" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -797,8 +797,8 @@
             <p class="card-meta">DJ Accelerator · <b>17% CTR</b></p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-secret-lg.webp" data-caption="The secret. Creator24" aria-label="Enlarge: The secret, Creator24"><img src="/portfolio/work/statics/creator24-secret-sm.webp" alt="The secret static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">The secret</p>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-find-deals-lg.webp" data-caption="Find paid brand deals. Creator24" aria-label="Enlarge: Find paid brand deals, Creator24"><img src="/portfolio/work/statics/creator24-find-deals-sm.webp" alt="Find paid brand deals static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Find paid brand deals</p>
             <p class="card-meta">Creator24</p>
           </li>
           <li class="static">
@@ -807,24 +807,29 @@
             <p class="card-meta">Rovella, spec</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-mirror-lg.webp" data-caption="For the man you’re becoming. Welham sunglasses, spec" aria-label="Enlarge: For the man you’re becoming, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-mirror-sm.webp" alt="For the man you’re becoming static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
-            <p class="card-title">For the man you’re becoming</p>
-            <p class="card-meta">Welham sunglasses, spec</p>
-          </li>
-          <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-find-deals-lg.webp" data-caption="Find paid brand deals. Creator24" aria-label="Enlarge: Find paid brand deals, Creator24"><img src="/portfolio/work/statics/creator24-find-deals-sm.webp" alt="Find paid brand deals static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">Find paid brand deals</p>
-            <p class="card-meta">Creator24</p>
-          </li>
-          <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/headaches-meme-lg.webp" data-caption="Types of headaches meme. DJ Accelerator, 5.5% CTR" aria-label="Enlarge: Types of headaches meme, DJ Accelerator"><img src="/portfolio/work/statics/headaches-meme-sm.webp" alt="Types of headaches meme static ad for DJ Accelerator" width="1200" height="1490" loading="lazy" decoding="async" /></button>
-            <p class="card-title">Types of headaches meme</p>
-            <p class="card-meta">DJ Accelerator · <b>5.5% CTR</b></p>
-          </li>
-          <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-pitch-scary-lg.webp" data-caption="Pitching shouldn’t feel scary. Creator24" aria-label="Enlarge: Pitching shouldn’t feel scary, Creator24"><img src="/portfolio/work/statics/creator24-pitch-scary-sm.webp" alt="Pitching shouldn’t feel scary static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
             <p class="card-title">Pitching shouldn’t feel scary</p>
             <p class="card-meta">Creator24</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/squibb-lunch-break-lg.webp" data-caption="Day 458 on my lunch break. Simon Squibb, live test, 3-ad set: 127 sign-ups at £1.54" aria-label="Enlarge: Day 458 on my lunch break, Simon Squibb, live test"><img src="/portfolio/work/statics/squibb-lunch-break-sm.webp" alt="Day 458 on my lunch break static ad for Simon Squibb" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Day 458 on my lunch break</p>
+            <p class="card-meta">Simon Squibb, live test · <b>3-ad set: 127 sign-ups at £1.54</b></p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-purple-fur-lg.webp" data-caption="The purple fur stool. Ice Fabrics, native ad, 3.2x ROAS (5 purchases on US$156), 12.5% CTR, 1.3% link CTR" aria-label="Enlarge: The purple fur stool, Ice Fabrics, story ad"><img src="/portfolio/work/statics/icefabrics-purple-fur-sm.webp" alt="Story ad for Ice Fabrics: a cat on a purple faux fur stool" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">The purple fur stool</p>
+            <p class="card-meta">Ice Fabrics · 3.2x ROAS · 12.5% CTR</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-with-without-lg.webp" data-caption="With / without. Creator24" aria-label="Enlarge: With / without, Creator24"><img src="/portfolio/work/statics/creator24-with-without-sm.webp" alt="With / without static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">With / without</p>
+            <p class="card-meta">Creator24</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-pick-your-character-lg.webp" data-caption="Pick your character. Welham sunglasses, spec" aria-label="Enlarge: Pick your character, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-pick-your-character-sm.webp" alt="Pick your character static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Pick your character</p>
+            <p class="card-meta">Welham sunglasses, spec</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-ai-pitch-lg.webp" data-caption="Pitch with AI. Creator24" aria-label="Enlarge: Pitch with AI, Creator24"><img src="/portfolio/work/statics/creator24-ai-pitch-sm.webp" alt="Pitch with AI static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -832,13 +837,18 @@
             <p class="card-meta">Creator24</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-1000-pairs-lg.webp" data-caption="1,000 pairs. Welham sunglasses, spec" aria-label="Enlarge: 1,000 pairs, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-1000-pairs-sm.webp" alt="1,000 pairs static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
-            <p class="card-title">1,000 pairs</p>
-            <p class="card-meta">Welham sunglasses, spec</p>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/ugly-doodle-lg.webp" data-caption="Ugly doodle. DJ Accelerator, 12 leads" aria-label="Enlarge: Ugly doodle, DJ Accelerator"><img src="/portfolio/work/statics/ugly-doodle-sm.webp" alt="Ugly doodle static ad for DJ Accelerator" width="928" height="1152" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Ugly doodle</p>
+            <p class="card-meta">DJ Accelerator · <b>12 leads</b></p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-with-without-lg.webp" data-caption="With / without. Creator24" aria-label="Enlarge: With / without, Creator24"><img src="/portfolio/work/statics/creator24-with-without-sm.webp" alt="With / without static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">With / without</p>
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-velvet-texts-lg.webp" data-caption="Wait, you made that?. Ice Fabrics, native ad, 3.6x ROAS (2 purchases on US$86), 5.9% CTR, 2.1% link CTR" aria-label="Enlarge: Wait, you made that?, Ice Fabrics, native ad"><img src="/portfolio/work/statics/icefabrics-velvet-texts-sm.webp" alt="Native ad for Ice Fabrics: a text thread about a homemade green velvet dress" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Wait, you made that?</p>
+            <p class="card-meta">Ice Fabrics · 3.6x ROAS · 5.9% CTR</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-stats-overlay-lg.webp" data-caption="Stats overlay. Creator24" aria-label="Enlarge: Stats overlay, Creator24"><img src="/portfolio/work/statics/creator24-stats-overlay-sm.webp" alt="Stats overlay static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Stats overlay</p>
             <p class="card-meta">Creator24</p>
           </li>
           <li class="static">
@@ -847,14 +857,14 @@
             <p class="card-meta">Rovella, spec</p>
           </li>
           <li class="static">
-            <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-stats-overlay-lg.webp" data-caption="Stats overlay. Creator24" aria-label="Enlarge: Stats overlay, Creator24"><img src="/portfolio/work/statics/creator24-stats-overlay-sm.webp" alt="Stats overlay static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
-            <p class="card-title">Stats overlay</p>
-            <p class="card-meta">Creator24</p>
-          </li>
-          <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-who-to-pitch-lg.webp" data-caption="Who should I pitch first?. Creator24" aria-label="Enlarge: Who should I pitch first?, Creator24"><img src="/portfolio/work/statics/creator24-who-to-pitch-sm.webp" alt="Who should I pitch first? static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
             <p class="card-title">Who should I pitch first?</p>
             <p class="card-meta">Creator24</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-mirror-lg.webp" data-caption="For the man you’re becoming. Welham sunglasses, spec" aria-label="Enlarge: For the man you’re becoming, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-mirror-sm.webp" alt="For the man you’re becoming static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
+            <p class="card-title">For the man you’re becoming</p>
+            <p class="card-meta">Welham sunglasses, spec</p>
           </li>
           <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-faceless-lg.webp" data-caption="Faceless brand deals. Creator24" aria-label="Enlarge: Faceless brand deals, Creator24"><img src="/portfolio/work/statics/creator24-faceless-sm.webp" alt="Faceless brand deals static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
@@ -862,9 +872,24 @@
             <p class="card-meta">Creator24</p>
           </li>
           <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/icefabrics-minky-fur-lg.webp" data-caption="Christmas sale: minky + fur. Ice Fabrics, 2.7x ROAS (12 purchases on US$265), 4.9% CTR, 1.8% link CTR" aria-label="Enlarge: Christmas sale: minky + fur, Ice Fabrics"><img src="/portfolio/work/statics/icefabrics-minky-fur-sm.webp" alt="Christmas sale static for Ice Fabrics minky and faux fur" width="1080" height="1350" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Christmas sale: minky + fur</p>
+            <p class="card-meta">Ice Fabrics · 2.7x ROAS · 4.9% CTR</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/headaches-meme-lg.webp" data-caption="Types of headaches meme. DJ Accelerator, 5.5% CTR" aria-label="Enlarge: Types of headaches meme, DJ Accelerator"><img src="/portfolio/work/statics/headaches-meme-sm.webp" alt="Types of headaches meme static ad for DJ Accelerator" width="1200" height="1490" loading="lazy" decoding="async" /></button>
+            <p class="card-title">Types of headaches meme</p>
+            <p class="card-meta">DJ Accelerator · <b>5.5% CTR</b></p>
+          </li>
+          <li class="static">
             <button class="static-open" type="button" data-full="/portfolio/work/statics/creator24-blank-phone-lg.webp" data-caption="Blank phone. Creator24" aria-label="Enlarge: Blank phone, Creator24"><img src="/portfolio/work/statics/creator24-blank-phone-sm.webp" alt="Blank phone static ad for Creator24" width="1080" height="1350" loading="lazy" decoding="async" /></button>
             <p class="card-title">Blank phone</p>
             <p class="card-meta">Creator24</p>
+          </li>
+          <li class="static">
+            <button class="static-open" type="button" data-full="/portfolio/work/statics/welham-1000-pairs-lg.webp" data-caption="1,000 pairs. Welham sunglasses, spec" aria-label="Enlarge: 1,000 pairs, Welham sunglasses, spec"><img src="/portfolio/work/statics/welham-1000-pairs-sm.webp" alt="1,000 pairs static ad for Welham sunglasses" width="1080" height="1341" loading="lazy" decoding="async" /></button>
+            <p class="card-title">1,000 pairs</p>
+            <p class="card-meta">Welham sunglasses, spec</p>
           </li>
       </ul>
     </div>
@@ -1059,6 +1084,15 @@
         <a class="ig-btn" href="https://ig.me/m/rudygoel_" target="_blank" rel="noopener">Message</a>
       </div>
       <div class="ig-grid" data-ig-grid hidden></div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Want ads like these for your brand?</h2>
+    <p>Send me a message with a link to your site and we'll get started.</p>
+    <div class="cta-btns">
+      <a class="btn" href="https://wa.me/61400963446?text=Hey%20Rudy%2C%20I%20just%20went%20through%20your%20portfolio.%20I%27d%20like%20to%20talk%20about%20working%20together." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.5-2.2-1.2-1 .9a5 5 0 0 1-2.2-2.2l.9-1L10 7.8z"/></svg>WhatsApp me</a>
+      <a class="btn btn-line" href="https://ig.me/m/rudygoel_" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg>DM me on Instagram</a>
     </div>
   </section>
 

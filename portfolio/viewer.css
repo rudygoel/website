@@ -213,6 +213,21 @@ a:focus-visible {
   .doc-next .btn { width: 100%; }
 }
 
+/* ---- Message me ---- */
+
+.cta { max-width: 620px; margin: 40px auto 0; padding: 32px 24px; border: 1px solid var(--border-strong); border-radius: 16px; background: var(--paper-raised); text-align: center; }
+.cta h2 { font-family: 'Lexend', var(--font-body); font-weight: 600; font-size: 32px; line-height: 1.2; margin: 0 0 10px; text-wrap: balance; }
+.cta p { margin: 0 0 22px; color: var(--ink-soft); font-size: 17px; line-height: 1.5; }
+.cta-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.cta .btn svg { width: 20px; height: 20px; flex: none; }
+.cta .btn-line, .doc-next .btn { background: transparent; color: var(--ink); }
+.cta .btn-line:hover, .doc-next .btn:hover { background: var(--ink); color: var(--paper-raised); border-color: var(--ink); }
+@media (max-width: 599px) {
+  .cta { margin: 32px 16px 0; padding: 26px 18px; }
+  .cta h2 { font-size: 27px; }
+  .cta .btn { width: 100%; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .tabs a, .btn { transition: none; }
 }
