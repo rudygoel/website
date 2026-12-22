@@ -4,6 +4,13 @@
       "maxDuration": 120
     }
   },
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/portfolio",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/dashboard",
