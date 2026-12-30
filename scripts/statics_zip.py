@@ -6,7 +6,7 @@ import html, io, os, pathlib, re, sys, zipfile
 from PIL import Image, ImageChops, ImageStat
 R = pathlib.Path(__file__).resolve().parents[1]
 PAGE, ZIP = R / "portfolio/index.html", R / "public/portfolio/rudy-goel-static-ads.zip"
-VAULT = pathlib.Path.home() / "Desktop/Second Brain/RESUMES/Creative Strategist/Rudy Goel - Static Ads (Dec 2026).zip"
+VAULT = pathlib.Path.home() / "Desktop/Second Brain/06 Me/RESUMES/Creative Strategist/Rudy Goel - Static Ads (Dec 2026).zip"
 s = PAGE.read_text(encoding="utf-8")
 cards = re.findall(r'<li class="static">.*?data-full="(/portfolio/[^"]+)".*?card-title">(.*?)</p>\s*<p class="card-meta">(.*?)</p>', s, re.S)
 clean = lambda t: re.sub(r"\s+", " ", re.sub(r'[/:?"*<>|\\]', " ", html.unescape(re.sub("<.*?>", "", t)))).strip()
